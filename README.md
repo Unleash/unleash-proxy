@@ -4,6 +4,8 @@
 
 For ongoing support, see the [Enterprise Edge deployment guide](https://docs.getunleash.io/unleash-edge/deploy). OSS Edge reaches end of life on December 31, 2026. See the [Edge lifecycle](https://docs.getunleash.io/unleash-edge#unleash-edge-oss).
 
+If you rely on custom activation strategies, check whether your Enterprise Edge deployment supports `CONTEXT_ENRICHERS`. Where available, you can enrich the evaluation context and use standard strategy constraints to replace custom strategy logic.
+
 [![Build & Tests](https://github.com/Unleash/unleash-proxy/workflows/Node.js%20CI/badge.svg?branch=main)](https://github.com/Unleash/unleash-proxy/actions/workflows/node.js.yml) [![npm](https://img.shields.io/npm/v/@unleash/proxy)](https://www.npmjs.com/package/@unleash/proxy) [![Docker Pulls](https://img.shields.io/docker/pulls/unleashorg/unleash-proxy)](https://hub.docker.com/r/unleashorg/unleash-proxy)
 
 ## Lifecycle status
